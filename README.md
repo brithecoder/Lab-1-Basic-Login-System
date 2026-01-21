@@ -48,7 +48,7 @@ node server.js
   "password": "password123"
 }
 ```
-![ScreenShot of register](../registerSS.png)
+![ScreenShot of register](./registerSS.png)
 **2. Login**
 **URL:** /api/Users/login
 
@@ -64,7 +64,7 @@ node server.js
 }
 ```
 ***Success Response:** Returns a token and user object.
-![ScreenShot of register](../loginSS.png)
+![ScreenShot of register](./loginSS.png)
 
 ## 🧪 Testing with Postman
 Set request type to POST.
